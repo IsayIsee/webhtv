@@ -85,6 +85,8 @@ jobs:
               }
             }'
 
-      - name: Abort merge on unresolved conflict
+      - name: Abort merge and fail on unresolved conflict
         if: steps.merge.outputs.status != '0' && steps.resolve-readme.outputs.resolved != 'true'
-        run: git merge --abort || true
+        run: |
+          git merge --abort || true
+          exit 1
