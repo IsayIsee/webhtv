@@ -2,6 +2,7 @@
 .idea/
 .vscode/
 .gradle/
+.cxx/
 build/
 dist/
 out/
@@ -29,4 +30,5 @@ __pycache__/
 third_party/sources/
 plans/
 .codex/task-state/
+CLAUDE.md
 docs/
